@@ -5,6 +5,28 @@
 */
 
 const PAINTINGS = [
+      {
+    id: "blossom",
+    title: "Blossom",
+    category: "Цветы и Травы",
+    medium: "масляная пастель, бумага",
+    size: "30 × 30 см",
+    price: 25000,
+    status: "available",
+    featured: false,
+    image: "images/blossom.jpeg"
+  },
+    {
+    id: "cvetenie",
+    title: "Цветение",
+    category: "Цветы и Травы",
+    medium: "масляная пастель, бумага",
+    size: "30 × 30 см",
+    price: 25000,
+    status: "available",
+    featured: false,
+    image: "images/cvetenie.jpeg"
+  },
   {
     id: "Shopot Trav",
     title: "Шёпот Трав",
