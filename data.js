@@ -47,7 +47,7 @@ const PAINTINGS = [
     price: 50000,
     status: "available",
     featured: false,
-    image: "images/bszkrainee pole.jpeg"
+    image: "images/beskrainee pole.jpeg"
   },
       {
     id: "blossom",
