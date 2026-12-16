@@ -88,8 +88,8 @@ const PAINTINGS = [
     category: "Животные",
     medium: "масло, холст на подрамнике",
     size: "40 × 40 см",
-    price: 25000,
-    status: "available",
+    price: null,
+    status: "sold",
     featured: false,
     image: "images/I,m crazy!.jpg"
   },
