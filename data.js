@@ -5,6 +5,50 @@
 */
 
 const PAINTINGS = [
+   {
+    id: "pole c m l m.",
+    title: "Поле с маками лютиками и маргаритками",
+    category: "Цветы и Травы",
+    medium: "масло, холст на подрамнике",
+    size: "80 × 100 см",
+    price: null,
+    status: "sold",
+    featured: false,
+    image: "images/pole c m l m.jpeg"
+  },
+ {
+    id: "2 woman",
+    title: "Две Женщины",
+    category: "Женщины",
+    medium: "масляная пастель, кофе. бумага",
+    size: "15 × 21 см",
+    price: null,
+    status: "sold",
+    featured: false,
+    image: "images/2 woman.jpeg"
+  }, 
+  {
+    id: "woman sid",
+    title: "Женщина сидящая",
+    category: "Женщины",
+    medium: "масляная пастель, кофе, бумага",
+    size: "15 × 21 см",
+    price: null,
+    status: "sold",
+    featured: false,
+    image: "images/woman sid.jpeg"
+  },
+  {
+    id: "beskrainee pole",
+    title: "Бескрайнее поле",
+    category: "Цветы и Травы",
+    medium: "масляная пастель, бумага",
+    size: "60 × 80 см",
+    price: 50000,
+    status: "available",
+    featured: false,
+    image: "images/bszkrainee pole.jpeg"
+  },
       {
     id: "blossom",
     title: "Blossom",
@@ -374,8 +418,8 @@ const PAINTINGS = [
     category: "Петербург",
     medium: "масло, холст на подрамнике",
     size: "30 × 30см",
-    price: 9000,
-    status: "available",
+    price:  null,
+    status: "sold",
     featured: true,
     image: "images/peterburg-6.jpg"
   },
@@ -440,8 +484,8 @@ const PAINTINGS = [
     category: "Цветы и травы",
     medium: "масляная пастель, крафт",
     size: "21 × 15 см",
-    price: 5000,
-    status: "available",
+    price: null,
+    status: "sold",
     featured: false,
     image: "images/tsvety-i-travy-13.jpg"
   },
@@ -506,8 +550,8 @@ const PAINTINGS = [
     category: "Цветы и травы",
     medium: "масляная пастель, крафт",
     size: "20 × 30см",
-    price: 7000,
-    status: "available",
+    price: null,
+    status: "sold",
     featured: false,
     image: "images/tsvety-i-travy-6.jpg"
   },
@@ -521,17 +565,6 @@ const PAINTINGS = [
     status: "available",
     featured: false,
     image: "images/tsvety-i-travy-7.jpg"
-  },
-  {
-    id: "tsvety-i-travy-8",
-    title: "Травы",
-    category: "Цветы и травы",
-    medium: "масляная пастель, картон",
-    size: "10 × 30см",
-    price: null,
-    status: "sold",
-    featured: false,
-    image: "images/tsvety-i-travy-8.jpg"
   },
   {
     id: "tsvety-i-travy-9",
