@@ -4,7 +4,40 @@
   как представитель своей категории (выбрано мной по одной на категорию).
 */
 
-const PAINTINGS = [
+const PAINTINGS = [ 
+   {
+    id: "hrustal",
+    title: "Хрусталь",
+    category: "Натюрморты",
+    medium: "акварель, бумага",
+    size: "15 × 21см",
+    price: 8000,
+    status: "available",
+    featured: false,
+    image: "images/hrustal.jpeg"
+  },
+  {
+    id: "pordruchki",
+    title: "Подруюки",
+    category: "Животные",
+    medium: "масляная пастель, бумага",
+    size: "20 × 30см",
+    price: null,
+    status: "sold",
+    featured: false,
+    image: "images/pordruchki.jpeg"
+  },
+  {
+    id: "tri dogs",
+    title: "три собаки",
+    category: "Животные",
+    medium: "акварель, бумага",
+    size: "14 × 25см",
+    price: 8000,
+    status: "available",
+    featured: false,
+    image: "images/tri dogs.jpeg"
+  },
    {
     id: "pole c m l m.",
     title: "Поле с маками лютиками и маргаритками",
@@ -77,8 +110,8 @@ const PAINTINGS = [
     category: "Цветы и Травы",
     medium: "масляная пастель, бумага",
     size: "60 × 60 см",
-    price: 50000,
-    status: "available",
+    price: null,
+    status: "sold",
     featured: false,
     image: "images/Shopot Trav.jpg"
   },
@@ -132,8 +165,8 @@ const PAINTINGS = [
     category: "Цветы и травы",
     medium: "масляная пастель, бумага",
     size: "30 × 40 см",
-    price: 13000,
-    status: "available",
+    price: null,
+    status: "sold",
     featured: false,
     image: "images/tainstvenni sad.jpg"
   },
