@@ -8,8 +8,8 @@ const PAINTINGS = [
   {
     id: "dohodniu dom",
     title: "Доходный дом Викторовой",
-    category: "Натюрморты",
-    medium: "акварель, бумага",
+    category: "Петербург",
+    medium: "масляная пастель, крафт",
     size: "20 × 30см",
     price: 8000,
     status: "available",
