@@ -4,7 +4,18 @@
   как представитель своей категории (выбрано мной по одной на категорию).
 */
 
-const PAINTINGS = [ 
+const PAINTINGS = [
+  {
+    id: "dohodniu dom",
+    title: "Доходный дом Викторовой",
+    category: "Натюрморты",
+    medium: "акварель, бумага",
+    size: "20 × 30см",
+    price: 8000,
+    status: "available",
+    featured: false,
+    image: "images/dohodniu dom.jpeg"
+  },
    {
     id: "hrustal",
     title: "Хрусталь",
@@ -70,6 +81,17 @@ const PAINTINGS = [
     status: "sold",
     featured: false,
     image: "images/woman sid.jpeg"
+  },
+  {
+    id: "sunflower",
+    title: "Подсолнух",
+    category: "Цветы и Травы",
+    medium: "масляная пастель, лен на подрамнике",
+    size: "45 × 20 см",
+    price: 17000,
+    status: "available",
+    featured: false,
+    image: "images/sunflower.jpeg"
   },
   {
     id: "beskrainee pole",
