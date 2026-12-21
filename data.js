@@ -14,7 +14,7 @@ const PAINTINGS = [
     price: 8000,
     status: "available",
     featured: false,
-    image: "images/dohodniu dom.jpg"
+    image: "images/dohodniu dom.jpeg"
   },
       {
     id: "Tufli",
@@ -29,7 +29,7 @@ const PAINTINGS = [
   },
     {
     id: "Teatr",
-    title: "Александринский",
+    title: "Александринский театр",
     category: "Новогодняя серия",
     medium: "мерцающая акварель, бумага",
     size: "15 × 21см",
@@ -51,7 +51,7 @@ const PAINTINGS = [
   },
   {
     id: "pordruchki",
-    title: "Подруюки",
+    title: "Подружки",
     category: "Животные",
     medium: "масляная пастель, бумага",
     size: "20 × 30см",
@@ -62,7 +62,7 @@ const PAINTINGS = [
   },
   {
     id: "tri dogs",
-    title: "три собаки",
+    title: "Три собачки",
     category: "Новогодняя серия",
     medium: "акварель, бумага",
     size: "14 × 25см",
