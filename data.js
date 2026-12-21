@@ -16,10 +16,21 @@ const PAINTINGS = [
     featured: false,
     image: "images/dohodniu dom.jpeg"
   },
+    {
+    id: "Teatr",
+    title: "Александринский",
+    category: "Новогодняя серия",
+    medium: "акварель, бумага",
+    size: "15 × 21см",
+    price: 10000,
+    status: "available",
+    featured: false,
+    image: "images/Teatr.jpeg"
+  },
   {
     id: "hrustal",
     title: "Хрусталь",
-    category: "Новый год",
+    category: "Новогодняя серия",
     medium: "акварель, бумага",
     size: "15 × 21см",
     price: 8000,
@@ -41,7 +52,7 @@ const PAINTINGS = [
   {
     id: "tri dogs",
     title: "три собаки",
-    category: "Животные",
+    category: "Новогодняя серия",
     medium: "акварель, бумага",
     size: "14 × 25см",
     price: 8000,
@@ -645,8 +656,8 @@ const PAINTINGS = [
   }
 ];
 
-const CATEGORY_ORDER = ["Женщины", "Животные", "Смеха ради", "Натюрморты", "Петербург", "Цветы и травы", "Новый год"];
-const HOME_ORDER = ["Петербург", "Женщины", "Животные", "Смеха ради", "Натюрморты", "Цветы и травы", "Новый год"];
+const CATEGORY_ORDER = ["Женщины", "Животные", "Смеха ради", "Натюрморты", "Петербург", "Цветы и травы", "Новогодняя серия"];
+const HOME_ORDER = ["Петербург", "Женщины", "Животные", "Смеха ради", "Натюрморты", "Цветы и травы", "Новогодняя серия];
 const BACKGROUND_IMAGES = [
   "images/tsvety-i-travy-1.jpg"
 ];
