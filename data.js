@@ -495,8 +495,8 @@ const PAINTINGS = [
     category: "Цветы и травы",
     medium: "масло, холст на подрамнике",
     size: "40 × 70 см",
-    price: 27000,
-    status: "available",
+    price: null,
+    status: "sold",
     featured: false,
     image: "images/tsvety-i-travy-1.jpg"
   },
@@ -638,8 +638,8 @@ const PAINTINGS = [
     category: "Цветы и травы",
     medium: "масляная пастель, бумага",
     size: "30 × 40 см",
-    price: 30000,
-    status: "available",
+    price: null,
+    status: "sold",
     featured: false,
     image: "images/tsvety-i-travy-15.jpeg"
   }
