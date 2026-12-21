@@ -14,7 +14,7 @@ const PAINTINGS = [
     price: 8000,
     status: "available",
     featured: false,
-    image: "images/dohodniu dom.jpeg"
+    image: "images/dohodniu dom.jpg"
   },
       {
     id: "Tufli",
