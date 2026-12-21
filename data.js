@@ -16,11 +16,22 @@ const PAINTINGS = [
     featured: false,
     image: "images/dohodniu dom.jpeg"
   },
+      {
+    id: "Tufli",
+    title: "Её блестящие туфельки",
+    category: "Новогодняя серия",
+    medium: "мерцающая акварель, бумага",
+    size: "14 × 25см",
+    price: 7000,
+    status: "available",
+    featured: false,
+    image: "images/Tufli.jpeg"
+  },
     {
     id: "Teatr",
     title: "Александринский",
     category: "Новогодняя серия",
-    medium: "акварель, бумага",
+    medium: "мерцающая акварель, бумага",
     size: "15 × 21см",
     price: 10000,
     status: "available",
