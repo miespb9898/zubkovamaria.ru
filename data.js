@@ -17,15 +17,15 @@ const PAINTINGS = [
     image: "images/Teatr Mari.jpeg"
   }
   {
-    id: "Козы что-то знают",
-    title: "Новогодняя серия",
+    id: "Kozlenok",
+    title: "Козы что то знают",
     category: "Животные",
     medium: "мерцающая акварель, бумага",
     size: "20 × 30см,)",
     price: null,
     status: "sold",
     featured: false,
-    image: "images/nechniu obyatya.jpeg"
+    image: "images/Kozlenok.jpeg"
   },
   {
     id: "nechniu obyatya",
