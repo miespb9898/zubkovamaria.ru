@@ -77,8 +77,8 @@ const PAINTINGS = [
     category: "Новогодняя серия",
     medium: "мерцающая акварель, бумага",
     size: "15 × 21см",
-    price: 10000,
-    status: "available",
+    price: null,
+    status: "sold",
     featured: false,
     image: "images/Teatr.jpeg"
   },
@@ -110,8 +110,8 @@ const PAINTINGS = [
     category: "Новогодняя серия",
     medium: "акварель, бумага",
     size: "14 × 25см",
-    price: 8000,
-    status: "available",
+    price: null,
+    status: "sold",
     featured: false,
     image: "images/tri dogs.jpeg"
   },
