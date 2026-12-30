@@ -11,8 +11,8 @@ const PAINTINGS = [
     category: "Животные",
     medium: "масляная пастель, бумага",
     size: "30 × 40см, (в раме 42 × 52см)",
-    price: 35000,
-    status: "available",
+    price: null,
+    status: "sold",
     featured: false,
     image: "images/nechniu obyatya.jpeg"
   },
