@@ -11,8 +11,8 @@ const PAINTINGS = [
     category: "Новогодняя серия",
     medium: "мерцающая акварель, бумага",
     size: "20 × 30см",
-    price: 10000,
-    status: "available",
+    price: null,
+    status: "sold",
     featured: false,
     image: "images/Teatr Mari.jpeg"
   },
