@@ -6,6 +6,28 @@
 
 const PAINTINGS = [
   {
+    id: "Teatr Mari",
+    title: "Мариинский театр",
+    category: "Новогодняя серия",
+    medium: "мерцающая акварель, бумага",
+    size: "20 × 30см",
+    price: 10000,
+    status: "available",
+    featured: false,
+    image: "images/Teatr Mari.jpeg"
+  }
+  {
+    id: "Козы что-то знают",
+    title: "Новогодняя серия",
+    category: "Животные",
+    medium: "мерцающая акварель, бумага",
+    size: "20 × 30см,)",
+    price: null,
+    status: "sold",
+    featured: false,
+    image: "images/nechniu obyatya.jpeg"
+  },
+  {
     id: "nechniu obyatya",
     title: "Нежные объятья",
     category: "Животные",
@@ -15,6 +37,17 @@ const PAINTINGS = [
     status: "sold",
     featured: false,
     image: "images/nechniu obyatya.jpeg"
+  },
+  {
+    id: "Svidanie",
+    title: "Свидание",
+    category: "Цветы и травы",
+    medium: "акварель, бумага",
+    size: "20 × 30 см",
+    price: null,
+    status: "sold",
+    featured: false,
+    image: "images/Svidanie.jpeg"
   },
   {
     id: "dohodniu dom",
