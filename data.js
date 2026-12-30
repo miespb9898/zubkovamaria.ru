@@ -5,6 +5,17 @@
 */
 
 const PAINTINGS = [
+    {
+    id: "nechniu obyatya",
+    title: "Нежные объятья",
+    category: "Животные",
+    medium: "маслянная пастель, бумага",
+    size: "30 × 40см, (в раме 42 × 52см),
+    price: 35000,
+    status: "available",
+    featured: false,
+    image: "images/nechniu obyatya.jpeg"
+  },
   {
     id: "dohodniu dom",
     title: "Доходный дом Викторовой",
