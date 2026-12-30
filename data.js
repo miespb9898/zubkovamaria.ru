@@ -15,13 +15,13 @@ const PAINTINGS = [
     status: "available",
     featured: false,
     image: "images/Teatr Mari.jpeg"
-  }
+  },
   {
     id: "Kozlenok",
     title: "Козы что то знают",
     category: "Животные",
     medium: "мерцающая акварель, бумага",
-    size: "20 × 30см,)",
+    size: "20 × 30см",
     price: null,
     status: "sold",
     featured: false,
